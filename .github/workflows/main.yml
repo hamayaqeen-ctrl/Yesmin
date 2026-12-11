@@ -12,7 +12,6 @@ jobs:
         with:
           java-version: '11'
           distribution: 'temurin'
-          cache: android
       - name: Build with Gradle
         run: ./gradlew assembleDebug
       - name: Upload APK
